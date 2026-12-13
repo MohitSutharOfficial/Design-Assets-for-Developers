@@ -464,6 +464,7 @@
 | [Musopen](https://musopen.org/music/)| An online copyright free classical music library |
 | [Pixabay](https://pixabay.com/music/)| Free music downloads for your project like Youtube videos, Music, Vlog, Film, Podcast etc. |
 | [Unminus](https://www.unminus.com/)| Free Premium Music for Your Projects 🎁 Royalty Free. Cleared for YouTube. |
+| [SFXMint](https://sfxmint.com/)| Free library of 10,800+ CC0 1.0 public domain sound effects for games, apps, and videos. |
 
 <div align="right">
     <b><a href="#table-of-contents">↥ Back To Top</a></b>
